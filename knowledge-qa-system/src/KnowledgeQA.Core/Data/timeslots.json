@@ -1,0 +1,10 @@
+[
+  { "Id": "TS001", "Name": "周一3-4节", "Type": "TimeSlot", "DayOfWeek": 1, "StartPeriod": 3, "EndPeriod": 4, "WeekRange": "1-16" },
+  { "Id": "TS002", "Name": "周一5-6节", "Type": "TimeSlot", "DayOfWeek": 1, "StartPeriod": 5, "EndPeriod": 6, "WeekRange": "1-16" },
+  { "Id": "TS003", "Name": "周二1-2节", "Type": "TimeSlot", "DayOfWeek": 2, "StartPeriod": 1, "EndPeriod": 2, "WeekRange": "1-16" },
+  { "Id": "TS004", "Name": "周二3-4节", "Type": "TimeSlot", "DayOfWeek": 2, "StartPeriod": 3, "EndPeriod": 4, "WeekRange": "1-16" },
+  { "Id": "TS005", "Name": "周三1-2节", "Type": "TimeSlot", "DayOfWeek": 3, "StartPeriod": 1, "EndPeriod": 2, "WeekRange": "1-16" },
+  { "Id": "TS006", "Name": "周三5-6节", "Type": "TimeSlot", "DayOfWeek": 3, "StartPeriod": 5, "EndPeriod": 6, "WeekRange": "1-16" },
+  { "Id": "TS007", "Name": "周四3-4节", "Type": "TimeSlot", "DayOfWeek": 4, "StartPeriod": 3, "EndPeriod": 4, "WeekRange": "1-16" },
+  { "Id": "TS008", "Name": "周五1-2节", "Type": "TimeSlot", "DayOfWeek": 5, "StartPeriod": 1, "EndPeriod": 2, "WeekRange": "1-16" }
+]

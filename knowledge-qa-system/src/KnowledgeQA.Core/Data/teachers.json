@@ -1,0 +1,42 @@
+[
+  {
+    "Id": "T001",
+    "Name": "张三",
+    "Type": "Teacher",
+    "Title": "教授",
+    "Email": "zhangsan@whu.edu.cn",
+    "Office": "计算机学院A栋302"
+  },
+  {
+    "Id": "T002",
+    "Name": "李四",
+    "Type": "Teacher",
+    "Title": "副教授",
+    "Email": "lisi@whu.edu.cn",
+    "Office": "计算机学院A栋205"
+  },
+  {
+    "Id": "T003",
+    "Name": "王五",
+    "Type": "Teacher",
+    "Title": "教授",
+    "Email": "wangwu@whu.edu.cn",
+    "Office": "计算机学院B栋410"
+  },
+  {
+    "Id": "T004",
+    "Name": "赵六",
+    "Type": "Teacher",
+    "Title": "讲师",
+    "Email": "zhaoliu@whu.edu.cn",
+    "Office": "计算机学院B栋108"
+  },
+  {
+    "Id": "T005",
+    "Name": "孙七",
+    "Type": "Teacher",
+    "Title": "副教授",
+    "Email": "sunqi@whu.edu.cn",
+    "Office": "计算机学院A栋501"
+  }
+]

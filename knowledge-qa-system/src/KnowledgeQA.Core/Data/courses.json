@@ -1,0 +1,92 @@
+[
+  {
+    "Id": "C001",
+    "Name": "数据结构",
+    "Type": "Course",
+    "CourseId": "CS2001",
+    "Credits": 4,
+    "Hours": 64,
+    "Description": "学习基本数据结构（线性表、树、图）及其操作算法，是计算机科学的核心基础课程。"
+  },
+  {
+    "Id": "C002",
+    "Name": "操作系统",
+    "Type": "Course",
+    "CourseId": "CS3001",
+    "Credits": 4,
+    "Hours": 64,
+    "Description": "学习操作系统的基本概念、原理和设计方法，包括进程管理、内存管理、文件系统等。"
+  },
+  {
+    "Id": "C003",
+    "Name": "编译原理",
+    "Type": "Course",
+    "CourseId": "CS3002",
+    "Credits": 3,
+    "Hours": 48,
+    "Description": "学习编译器设计的基本原理和技术，包括词法分析、语法分析、语义分析和代码生成。"
+  },
+  {
+    "Id": "C004",
+    "Name": "计算机网络",
+    "Type": "Course",
+    "CourseId": "CS3003",
+    "Credits": 3,
+    "Hours": 48,
+    "Description": "学习计算机网络的基本概念、体系结构、协议和应用，重点掌握TCP/IP协议栈。"
+  },
+  {
+    "Id": "C005",
+    "Name": "人工智能",
+    "Type": "Course",
+    "CourseId": "CS4001",
+    "Credits": 3,
+    "Hours": 48,
+    "Description": "学习人工智能的基本概念、方法和技术，包括搜索、推理、机器学习和深度学习基础。"
+  },
+  {
+    "Id": "C006",
+    "Name": "C语言程序设计",
+    "Type": "Course",
+    "CourseId": "CS1001",
+    "Credits": 4,
+    "Hours": 64,
+    "Description": "学习C语言的基本语法、程序设计方法和调试技巧，是编程入门课程。"
+  },
+  {
+    "Id": "C007",
+    "Name": "计算机组成原理",
+    "Type": "Course",
+    "CourseId": "CS2002",
+    "Credits": 4,
+    "Hours": 64,
+    "Description": "学习计算机硬件系统的基本组成和工作原理，包括运算器、控制器、存储器和I/O系统。"
+  },
+  {
+    "Id": "C008",
+    "Name": "数据库系统",
+    "Type": "Course",
+    "CourseId": "CS3004",
+    "Credits": 3,
+    "Hours": 48,
+    "Description": "学习数据库系统的基本概念、关系模型、SQL语言和数据库设计方法。"
+  },
+  {
+    "Id": "C009",
+    "Name": "软件工程",
+    "Type": "Course",
+    "CourseId": "CS3005",
+    "Credits": 3,
+    "Hours": 48,
+    "Description": "学习软件开发的方法论、流程和工具，包括需求分析、设计、测试和项目管理。"
+  },
+  {
+    "Id": "C010",
+    "Name": "离散数学",
+    "Type": "Course",
+    "CourseId": "CS1002",
+    "Credits": 3,
+    "Hours": 48,
+    "Description": "学习集合论、图论、代数系统和数理逻辑等离散数学基础知识。"
+  }
+]

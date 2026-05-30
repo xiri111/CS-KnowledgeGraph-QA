@@ -1,0 +1,7 @@
+[
+  { "Id": "R001", "Name": "教1-101", "Type": "Classroom", "Capacity": 120, "RoomType": "多媒体" },
+  { "Id": "R002", "Name": "教1-203", "Type": "Classroom", "Capacity": 80, "RoomType": "普通" },
+  { "Id": "R003", "Name": "教2-301", "Type": "Classroom", "Capacity": 150, "RoomType": "多媒体" },
+  { "Id": "R004", "Name": "教3-105", "Type": "Classroom", "Capacity": 60, "RoomType": "实验室" },
+  { "Id": "R005", "Name": "教3-201", "Type": "Classroom", "Capacity": 100, "RoomType": "多媒体" }
+]
